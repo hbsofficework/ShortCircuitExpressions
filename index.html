@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><text y=%2226%22 font-size=%2232%22>⚡</text></svg>"
+    type="image/svg+xml">
+  <title>JS Expressions Using Short-Circuit - Outputs Q1 – Q75</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      padding: 20px;
+      background-color: #f8f9fa;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    table {
+      table-layout: fixed;
+      word-wrap: break-word;
+    }
+
+    .table td,
+    .table th {
+      vertical-align: middle;
+    }
+
+    .table-hover tbody tr:hover {
+      background-color: #e2e6ea;
+      transition: background-color 0.2s ease-in-out;
+    }
+
+    h1 {
+      color: #0d6efd;
+      text-align: center;
+    }
+
+    p {
+      font-size: 1.1rem;
+    }
+  </style>
+  <script src="script.js"></script>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1 class="my-4 text-center">JS Expressions Using Short-Circuit - Questions and Outputs (Q1 – Q75)</h1>
+
+    <p class="mb-4 text-center">All expressions use <strong>short-circuit</strong> evaluation with
+      <code>let a = 5</code>. <strong class="text-warning">Open the browser console (F12) to verify outputs.
+      </strong>
+    </p>
+
+    <div class="table-responsive shadow-sm rounded">
+      <table class="table table-bordered table-striped table-hover align-middle text-wrap">
+        <colgroup>
+          <col style="width: 16.66%;">
+          <col style="width: 66.66%;">
+          <col style="width: 16.66%;">
+        </colgroup>
+        <thead class="table-dark">
+          <tr>
+            <th scope="col">Question</th>
+            <th scope="col">Expression</th>
+            <th scope="col">Output</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Q1</td>
+            <td>let exp1 = ((4 + 5) && "abc" || false + "test") * (a-- || --a) || (false && (++a + 1)) * "end";</td>
+            <td>NaN</td>
+          </tr>
+          <tr>
+            <td>Q2</td>
+            <td>let exp2 = 10 * ("foo" && 5 + (++a) || "bar") && (false + "test") || 0 && true;</td>
+            <td>falsetest</td>
+          </tr>
+          <tr>
+            <td>Q3</td>
+            <td>let exp3 = 3 + (a-- || "start") * 4 && (--a + "value") * (1 + 2) + "result";</td>
+            <td>NaNresult</td>
+          </tr>
+          <tr>
+            <td>Q4</td>
+            <td>let exp4 = "hello" * (++a + true) || (2 + 3 * "abc") * (0 + 1) + "xyz" && 0;</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td>Q5</td>
+            <td>let exp5 = (true || (0 + 1) * "test" && 4) || (false && 3 + "value") * a-- + 2;</td>
+            <td>true</td>
+          </tr>
+          <tr>
+            <td>Q6</td>
+            <td>let exp6 = ++a + "abc" && (4 * 2) + 3 || (0 + 1) && (3 * "hello") || a--;</td>
+            <td>11</td>
+          </tr>
+          <tr>
+            <td>Q7</td>
+            <td>let exp7 = ("foo" + 5) * (++a + true) || 2 * 3 + (true + 2) || "result";</td>
+            <td>9</td>
+          </tr>
+          <tr>
+            <td>Q8</td>
+            <td>let exp8 = (0 + 1) && (true + 0) || (false + "test") * 4 && 3 + 2 || "value";</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td>Q9</td>
+            <td>let exp9 = 3 * "abc" + (true + 1) || (++a + "test") && (3 + "result") || null;</td>
+            <td>3result</td>
+          </tr>
+          <tr>
+            <td>Q10</td>
+            <td>let exp10 = (++a + false) && "start" || 0 + 1 && "value" || 5 * "end" && a++;</td>
+            <td>start</td>
+          </tr>
+
+          <tr>
+            <td>Q11</td>
+            <td>let exp11 = (false && "hello") + (a++ || 3 + "test") * 4 || 5 * "abc" && 0;</td>
+            <td>20</td>
+          </tr>
+          <tr>
+            <td>Q12</td>
+            <td>let exp12 = "hello" * (true + 0) + 2 || (false + 1) * 3 && "result" || 4 + "test";</td>
+            <td>result</td>
+          </tr>
+          <tr>
+            <td>Q13</td>
+            <td>let exp13 = 5 * (a++ || false) + 2 && (false + "test") || 3 * "end" && 4;</td>
+            <td>falsetest</td>
+          </tr>
+          <tr>
+            <td>Q14</td>
+            <td>let exp14 = (false + "abc") * 2 || (--a + 1) * "start" + 3 && 4 || "end";</td>
+            <td>end</td>
+          </tr>
+          <tr>
+            <td>Q15</td>
+            <td>let exp15 = (0 + "foo") * 3 + (true && "result") || "start" + (++a + 1) * 4;</td>
+            <td>NaNresult</td>
+          </tr>
+          <tr>
+            <td>Q16</td>
+            <td>let exp16 = 2 * "end" || (false && true) || "start" + (--a + 2) * 5 && null;</td>
+            <td>null</td>
+          </tr>
+          <tr>
+            <td>Q17</td>
+            <td>let exp17 = 3 + 2 * ("test" + a--) && (false + 3) * 5 || 0 + "value" && 4;</td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <td>Q18</td>
+            <td>let exp18 = "start" && (false || 2 * "end") || (++a + 1) * 3 + "result" && 0;</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td>Q19</td>
+            <td>let exp19 = ((5 + 1) && "foo") || (++a + 2) * (false + 3) + "test" && 7;</td>
+            <td>foo</td>
+          </tr>
+          <tr>
+            <td>Q20</td>
+            <td>let exp20 = 2 * 3 + "hello" && (false + ++a) * "result" || "end" + 5 || 0;</td>
+            <td>end5</td>
+          </tr>
+
+          <tr>
+            <td>Q21</td>
+            <td>let exp21 = 5 * (true + ++a) && ("test" + false) || 7 * (true + 2) + "value";</td>
+            <td>testfalse</td>
+          </tr>
+          <tr>
+            <td>Q22</td>
+            <td>let exp22 = "foo" + 4 && (++a + 1) * "start" || 5 + 6 * (false + true) && "test";</td>
+            <td>test</td>
+          </tr>
+          <tr>
+            <td>Q23</td>
+            <td>let exp23 = (false && 2) || (a++ + 1) * "end" && "start" || 4 * 5 && "result";</td>
+            <td>result</td>
+          </tr>
+          <tr>
+            <td>Q24</td>
+            <td>let exp24 = 3 + 2 * "test" || (false + a--) * "hello" && "world" + 1 || 2;</td>
+            <td>2</td>
+          </tr>
+          <tr>
+            <td>Q25</td>
+            <td>let exp25 = (3 + 4) * (false || a--) && 5 || "start" + 1 + "test" && 0;</td>
+            <td>5</td>
+          </tr>
+          <tr>
+            <td>Q26</td>
+            <td>let exp26 = "hello" && 3 * 2 + (a++ + 1) || (false + true) * "result" + "end";</td>
+            <td>12</td>
+          </tr>
+          <tr>
+            <td>Q27</td>
+            <td>let exp27 = 3 * "test" + (true + 2) && (false || "value") || "start" + a++;</td>
+            <td>start5</td>
+          </tr>
+          <tr>
+            <td>Q28</td>
+            <td>let exp28 = (false + 1) * "hello" || 3 + (a-- && 5) * "result" || "world";</td>
+            <td>world</td>
+          </tr>
+          <tr>
+            <td>Q29</td>
+            <td>let exp29 = "start" + 2 * (true || 1) && (false || "value") * 5 + "result";</td>
+            <td>NaNresult</td>
+          </tr>
+          <tr>
+            <td>Q30</td>
+            <td>let exp30 = (true + 3) * "test" || 1 * 5 && (false + "value") + "end" || a--;</td>
+            <td>falsevalueend</td>
+          </tr>
+
+          <tr>
+            <td>Q31</td>
+            <td>let exp31 = 3 + "end" || 2 * "test" && (++a + true) || "start" + 1;</td>
+            <td>3end</td>
+          </tr>
+          <tr>
+            <td>Q32</td>
+            <td>let exp32 = (0 + 3) * (true + false) || 5 * "hello" + 2 && (false + "test");</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>Q33</td>
+            <td>let exp33 = 2 + 3 && ("end" + a++) || (false + "test") * 4 && 5;</td>
+            <td>end5</td>
+          </tr>
+          <tr>
+            <td>Q34</td>
+            <td>let exp34 = "hello" + 4 * (false + a--) || 3 && "start" + 1 || (true + "test");</td>
+            <td>hello20</td>
+          </tr>
+          <tr>
+            <td>Q35</td>
+            <td>let exp35 = "start" && (a-- || "test") * 4 + 5 && (false + "end") || 2;</td>
+            <td>falseend</td>
+          </tr>
+          <tr>
+            <td>Q36</td>
+            <td>let exp36 = 1 + "value" && (++a + 2) || (3 + "result") * true && 4;</td>
+            <td>8</td>
+          </tr>
+          <tr>
+            <td>Q37</td>
+            <td>let exp37 = "hello" && 2 + "test" || (++a + 3) && (true + "value") + 1;</td>
+            <td>2test</td>
+          </tr>
+          <tr>
+            <td>Q38</td>
+            <td>let exp38 = 5 * (a-- || "test") && 6 * "result" || 2 + "end";</td>
+            <td>2end</td>
+          </tr>
+          <tr>
+            <td>Q39</td>
+            <td>let exp39 = "start" && (false + 1) * 2 || 3 + 4 * "hello" + 5 && 0;</td>
+            <td>2</td>
+          </tr>
+          <tr>
+            <td>Q40</td>
+            <td>let exp40 = (false || "test") * 5 || 6 + (a-- && "result") * 4;</td>
+            <td>NaN</td>
+          </tr>
+
+          <tr>
+            <td>Q41</td>
+            <td>let exp41 = "start" && (3 + 2) * "test" + 5 || 4 * (false + 1) && "hello";</td>
+            <td>hello</td>
+          </tr>
+          <tr>
+            <td>Q42</td>
+            <td>let exp42 = 1 + 2 * "end" || (false + 3) && "result" * 4 + a--;</td>
+            <td>NaN</td>
+          </tr>
+          <tr>
+            <td>Q43</td>
+            <td>let exp43 = (false && a--) || 4 * (3 + 2) && "start" + 5;</td>
+            <td>start5</td>
+          </tr>
+          <tr>
+            <td>Q44</td>
+            <td>let exp44 = 3 + 2 * (true + 5) && "value" + 1 || (++a + 2) + "test";</td>
+            <td>value1</td>
+          </tr>
+          <tr>
+            <td>Q45</td>
+            <td>let exp45 = (false || 1) + "test" && 5 + (3 * a--) || "end" + 2;</td>
+            <td>20</td>
+          </tr>
+          <tr>
+            <td>Q46</td>
+            <td>let exp46 = (2 * a-- + 4) && "test" || 3 + "hello" && (false + 1) * 5;</td>
+            <td>test</td>
+          </tr>
+          <tr>
+            <td>Q47</td>
+            <td>let exp47 = 0 + "result" && (3 + 1) * 2 || (false + a--) * "end";</td>
+            <td>8</td>
+          </tr>
+          <tr>
+            <td>Q48</td>
+            <td>let exp48 = (false || 1) * "test" && 4 || (true + 2) * "hello" + a--;</td>
+            <td>NaN</td>
+          </tr>
+          <tr>
+            <td>Q49</td>
+            <td>let exp49 = (2 * 3) + "result" && 4 * (a-- + 1) || "start" + 2 + "end";</td>
+            <td>24</td>
+          </tr>
+          <tr>
+            <td>Q50</td>
+            <td>let exp50 = 32 && true - ++a && " " || "true";</td>
+            <td>" "</td>
+          </tr>
+          <tr>
+            <td>Q51</td>
+            <td>let exp51 = (5 + 2) * (a-- + 1) || "start" + (++a + "end") * 3;</td>
+            <td>42</td>
+          </tr>
+          <tr>
+            <td>Q52</td>
+            <td>let exp52 = (++a && 3) * "test" || 4 + "start" * (a-- + "result");</td>
+            <td>NaN</td>
+          </tr>
+          <tr>
+            <td>Q53</td>
+            <td>let exp53 = 3 + "value" * (++a + 1) || (a-- && "start") + "end";</td>
+            <td>startend</td>
+          </tr>
+          <tr>
+            <td>Q54</td>
+            <td>let exp54 = (a-- + 2) * "result" || (false && 5) * "test" + 4;</td>
+            <td>NaN</td>
+          </tr>
+          <tr>
+            <td>Q55</td>
+            <td>let exp55 = "start" + 5 * (a-- + "test") || (false + 2) * "value";</td>
+            <td>startNaN</td>
+          </tr>
+          <tr>
+            <td>Q56</td>
+            <td>let exp56 = 4 * (a-- + 1) + "test" || (++a + 3) * "start" + 5;</td>
+            <td>24test</td>
+          </tr>
+          <tr>
+            <td>Q57</td>
+            <td>let exp57 = (3 * "test" + 1) || (++a && a--) * "result" || "value";</td>
+            <td>value</td>
+          </tr>
+          <tr>
+            <td>Q58</td>
+            <td>let exp58 = (a-- + "start") * "result" || (false + 2) + "end" + 3;</td>
+            <td>2end3</td>
+          </tr>
+          <tr>
+            <td>Q59</td>
+            <td>let exp59 = 5 * (a-- + 3) * "test" || (false && "start") + 2;</td>
+            <td>2</td>
+          </tr>
+          <tr>
+            <td>Q60</td>
+            <td>let exp60 = (a-- + "value") * "test" + 4 || (false + 2) * "end";</td>
+            <td>NaN</td>
+          </tr>
+          <tr>
+            <td>Q61</td>
+            <td>let exp61 = 3 + (++a + "result") || (a-- + 2) * "test" + 5;</td>
+            <td>36result</td>
+          </tr>
+          <tr>
+            <td>Q62</td>
+            <td>let exp62 = "start" + (a-- + "test") * 3 || (false && 4) * "end" + 5;</td>
+            <td>startNaN</td>
+          </tr>
+          <tr>
+            <td>Q63</td>
+            <td>let exp63 = (++a + 2) * "test" || "value" + (a-- + 3) * "result";</td>
+            <td>valueNaN</td>
+          </tr>
+          <tr>
+            <td>Q64</td>
+            <td>let exp64 = 5 * "end" + (a-- + 1) * "test" || "start" + (false && "result");</td>
+            <td>startfalse</td>
+          </tr>
+          <tr>
+            <td>Q65</td>
+            <td>let exp65 = "value" + 3 * (a-- + "test") || (false + 1) * "end";</td>
+            <td>valueNaN</td>
+          </tr>
+          <tr>
+            <td>Q66</td>
+            <td>let exp66 = (++a + "test") * 2 || (a-- + 1) * "start" + "result";</td>
+            <td>NaNresult</td>
+          </tr>
+          <tr>
+            <td>Q67</td>
+            <td>let exp67 = "start" + (a-- + 3) * "end" || (++a + "test") * 5;</td>
+            <td>startNaN</td>
+          </tr>
+          <tr>
+            <td>Q68</td>
+            <td>let exp68 = 2 * (a-- + 1) + "result" || (false && "start") * 3;</td>
+            <td>12result</td>
+          </tr>
+          <tr>
+            <td>Q69</td>
+            <td>let exp69 = 4 + (a-- + "test") * 5 || (false + 2) * "start";</td>
+            <td>NaN</td>
+          </tr>
+          <tr>
+            <td>Q70</td>
+            <td>let exp70 = (a-- + 2) * "result" || (false && "end") + 3;</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>Q71</td>
+            <td>let exp71 = "test" + 2 * (a-- + 3) || (false && "start") + 4;</td>
+            <td>test16</td>
+          </tr>
+          <tr>
+            <td>Q72</td>
+            <td>let exp72 = 3 * (a-- + "value") || (false + 2) * "test";</td>
+            <td>NaN</td>
+          </tr>
+          <tr>
+            <td>Q73</td>
+            <td>let exp73 = (a-- + "test") * 4 || (false + 1) * "result" + "start";</td>
+            <td>NaNstart</td>
+          </tr>
+          <tr>
+            <td>Q74</td>
+            <td>let exp74 = (++a + 5) * "end" || (a-- + 2) * "result" + "start";</td>
+            <td>NaNstart</td>
+          </tr>
+          <tr>
+            <td>Q75</td>
+            <td>let exp75 = (3 * "test") + (a-- + "start") || (false + 1) * "result";</td>
+            <td>NaN5start</td>
+        </tbody>
+      </table>
+
+</body>
+
+</html>
